@@ -100,3 +100,4 @@ st.divider()
 st.caption(
     "Kidney Disease Classification using Convolutional Neural Networks (CNN)"
 )
+
