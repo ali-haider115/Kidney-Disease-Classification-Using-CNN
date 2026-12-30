@@ -1,0 +1,23 @@
+KIDNEY DISEASE CLASSIFICATION REPORT
+
+Validation Loss     : 0.1080
+Validation Accuracy : 97.32%
+
+Test Loss           : 0.1054
+Test Accuracy       : 96.79%
+Precision           : 0.9694
+Recall              : 0.9679
+F1 Score            : 0.9672
+
+CLASSIFICATION REPORT
+
+              precision    recall  f1-score   support
+
+        Cyst     0.9377    1.0000    0.9679       557
+      Normal     0.9973    0.9724    0.9847       761
+       Stone     0.9882    0.8116    0.8912       207
+       Tumor     0.9474    1.0000    0.9730       342
+
+    accuracy                         0.9679      1867
+   macro avg     0.9677    0.9460    0.9542      1867
+weighted avg     0.9694    0.9679    0.9672      1867
